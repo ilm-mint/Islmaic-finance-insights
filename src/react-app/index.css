@@ -106,3 +106,42 @@
     cursor: pointer;
   }
 }
+
+/* Mobile nav link glow hover effects */
+.mobile-nav-link {
+  transition: all 0.3s ease;
+}
+
+.mobile-nav-link:hover,
+.mobile-nav-link:active {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.25), 0 0 8px rgba(16, 185, 129, 0.15) !important;
+  border-color: rgba(16, 185, 129, 0.5) !important;
+  background: rgba(236, 253, 245, 0.85) !important;
+  color: #059669 !important;
+  transform: translateY(-1px);
+}
+
+.dark .mobile-nav-link:hover,
+.dark .mobile-nav-link:active {
+  box-shadow: 0 0 24px rgba(52, 211, 153, 0.2), 0 0 10px rgba(52, 211, 153, 0.12) !important;
+  border-color: rgba(52, 211, 153, 0.45) !important;
+  background: rgba(6, 78, 59, 0.35) !important;
+  color: #34d399 !important;
+  transform: translateY(-1px);
+}
+
+.mobile-nav-dot {
+  transition: all 0.3s ease;
+}
+
+.mobile-nav-link:hover .mobile-nav-dot,
+.mobile-nav-link:active .mobile-nav-dot {
+  background: #10b981 !important;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.7);
+}
+
+.dark .mobile-nav-link:hover .mobile-nav-dot,
+.dark .mobile-nav-link:active .mobile-nav-dot {
+  background: #34d399 !important;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.6);
+}

@@ -7,10 +7,11 @@ import GlobalExamples from '@/react-app/components/GlobalExamples';
 import Challenges from '@/react-app/components/Challenges';
 import CallToAction from '@/react-app/components/CallToAction';
 import Footer from '@/react-app/components/Footer';
+import { AuroraBackground } from '@/react-app/components/ui/aurora-background';
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
+    <AuroraBackground>
       <Navbar />
       <Hero />
       <Problem />
@@ -20,6 +21,6 @@ export default function Home() {
       <Challenges />
       <CallToAction />
       <Footer />
-    </div>
+    </AuroraBackground>
   );
 }

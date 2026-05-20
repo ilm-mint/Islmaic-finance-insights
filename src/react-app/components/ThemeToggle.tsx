@@ -11,7 +11,7 @@ export default function ThemeToggle() {
       variant="ghost"
       size="icon"
       onClick={toggleTheme}
-      className="relative"
+      className="relative transition-all duration-300 hover:scale-105 dark:bg-zinc-800 dark:border dark:border-zinc-700 dark:hover:border-emerald-500/50"
       aria-label="Toggle theme"
     >
       <motion.div
@@ -24,7 +24,7 @@ export default function ThemeToggle() {
         transition={{ duration: 0.3 }}
         className="absolute"
       >
-        <Sun className="h-5 w-5" />
+        <Sun className="h-5 w-5 text-amber-500 drop-shadow-[0_0_8px_rgba(245,158,11,0.4)]" />
       </motion.div>
       <motion.div
         initial={false}
@@ -36,7 +36,7 @@ export default function ThemeToggle() {
         transition={{ duration: 0.3 }}
         className="absolute"
       >
-        <Moon className="h-5 w-5" />
+        <Moon className="h-5 w-5 text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.3)]" />
       </motion.div>
     </Button>
   );
