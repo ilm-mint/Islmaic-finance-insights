@@ -37,7 +37,7 @@ export default function Challenges() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="challenges" className="py-20 sm:py-32 bg-white dark:bg-slate-900">
+    <section id="challenges" className="py-20 sm:py-32 bg-transparent">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -64,7 +64,7 @@ export default function Challenges() {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl px-6 overflow-hidden"
+                className="bg-white/40 dark:bg-white/5 border border-slate-200/40 dark:border-white/10 rounded-2xl px-6 overflow-hidden backdrop-blur-sm"
               >
                 <AccordionTrigger className="hover:no-underline py-6">
                   <div className="flex items-center gap-4 text-left">
@@ -88,7 +88,7 @@ export default function Challenges() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="mt-12 bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-200 dark:border-emerald-800/30 rounded-2xl p-8 text-center"
+          className="mt-12 bg-emerald-50/50 dark:bg-emerald-900/10 border border-emerald-200 dark:border-emerald-800/30 rounded-2xl p-8 text-center"
         >
           <p className="text-lg leading-relaxed text-slate-700 dark:text-slate-300">
             Several jurisdictions including the UK, Singapore, and Kenya have developed regulatory accommodations for Islamic banking within their existing financial systems, providing reference models for policy adaptation.

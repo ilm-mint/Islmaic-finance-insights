@@ -15,7 +15,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-700">
+    <footer className="bg-white/10 backdrop-blur-sm border-t border-slate-200/40 dark:border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         {/* Social Links */}
-        <div className="flex flex-col sm:flex-row justify-between items-center pt-8 border-t border-slate-200 dark:border-slate-700">
+        <div className="flex flex-col sm:flex-row justify-between items-center pt-8 border-t border-slate-200 dark:border-white/10">
           <p className="text-slate-600 dark:text-slate-400 text-sm mb-4 sm:mb-0">
             © 2024 Islamic Finance Insight – India. All rights reserved.
           </p>
@@ -59,7 +59,7 @@ export default function Footer() {
                 key={social.label}
                 href={social.href}
                 aria-label={social.label}
-                className="w-10 h-10 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-[#0f766e]/10 dark:hover:bg-[#14b8a6]/10 flex items-center justify-center transition-colors"
+                className="w-10 h-10 rounded-lg bg-slate-100 dark:bg-white/5 hover:bg-[#0f766e]/10 dark:hover:bg-white/10 flex items-center justify-center transition-colors"
               >
                 <social.icon className="w-5 h-5 text-slate-600 dark:text-slate-400" />
               </a>

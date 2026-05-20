@@ -31,7 +31,7 @@ export default function WhatIsIslamicBanking() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="what" className="py-20 sm:py-32 bg-slate-50 dark:bg-slate-800">
+    <section id="what" className="py-20 sm:py-32 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left: Explanation */}
@@ -64,7 +64,7 @@ export default function WhatIsIslamicBanking() {
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 hover:shadow-md transition-all h-full">
+                <div className="bg-white/40 dark:bg-white/5 border border-slate-200/40 dark:border-white/10 rounded-2xl p-6 hover:shadow-md transition-all h-full backdrop-blur-sm">
                   <div className="w-12 h-12 rounded-lg bg-[#0f766e]/10 dark:bg-[#14b8a6]/10 flex items-center justify-center mb-4">
                     <feature.icon className="w-6 h-6 text-[#0f766e] dark:text-[#14b8a6]" />
                   </div>

@@ -69,7 +69,7 @@ export default function WhyIndiaNeedsIt() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="why" className="py-20 sm:py-32 bg-white dark:bg-slate-900">
+    <section id="why" className="py-20 sm:py-32 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -94,7 +94,7 @@ export default function WhyIndiaNeedsIt() {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-200 dark:border-emerald-800/30 rounded-2xl p-8 text-center"
+              className="bg-emerald-50/50 dark:bg-emerald-900/10 border border-emerald-200/50 dark:border-emerald-800/30 rounded-2xl p-8 text-center backdrop-blur-sm"
             >
               <AnimatedCounter value={stat.value} suffix={stat.suffix} />
               <p className="text-slate-600 dark:text-slate-400 mt-2 font-medium">{stat.label}</p>
@@ -111,7 +111,7 @@ export default function WhyIndiaNeedsIt() {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.3 + index * 0.1 }}
             >
-              <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 h-full hover:shadow-md transition-all">
+              <div className="bg-white/40 dark:bg-white/5 border border-slate-200/40 dark:border-white/10 rounded-2xl p-6 h-full hover:shadow-md transition-all backdrop-blur-sm">
                 <div className="w-12 h-12 rounded-lg bg-[#0f766e]/10 dark:bg-[#14b8a6]/10 flex items-center justify-center mb-4">
                   <benefit.icon className="w-6 h-6 text-[#0f766e] dark:text-[#14b8a6]" />
                 </div>

@@ -13,16 +13,10 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{
-        background: 'radial-gradient(ellipse 100% 50% at 50% 100%, rgba(244, 162, 97, 0.07) 0%, transparent 50%), #f4f3ef'
-      }}
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-transparent"
     >
-      {/* Dark mode gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-900 to-slate-800 dark:block hidden" />
-
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-32">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -41,7 +35,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-xl sm:text-2xl text-slate-600 dark:text-slate-300 mb-10 max-w-3xl mx-auto leading-relaxed"
+          className="text-xl sm:text-2xl text-slate-600 dark:text-slate-300 mb-12 max-w-3xl mx-auto leading-relaxed"
         >
           Examining the absence of Shariah-compliant banking infrastructure in India and its implications for financial inclusion.
         </motion.p>

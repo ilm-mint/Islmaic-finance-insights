@@ -26,7 +26,7 @@ export default function Problem() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="problem" className="py-20 sm:py-32 bg-white dark:bg-slate-900">
+    <section id="problem" className="py-20 sm:py-32 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -51,7 +51,7 @@ export default function Problem() {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
-              <div className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-8 h-full hover:shadow-md transition-all">
+              <div className="bg-white/40 dark:bg-white/5 border border-slate-200/40 dark:border-white/10 rounded-2xl p-8 h-full hover:shadow-md transition-all backdrop-blur-sm">
                 <div className="w-14 h-14 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 flex items-center justify-center mb-6">
                   <problem.icon className="w-7 h-7 text-[#0f766e] dark:text-[#14b8a6]" />
                 </div>

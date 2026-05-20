@@ -85,7 +85,7 @@
   body {
     @apply text-foreground antialiased;
     font-family: "Inter Variable", "Inter", system-ui, sans-serif;
-    background: #f4f3ef;
+    background: transparent;
   }
 
   .emoji-flags {

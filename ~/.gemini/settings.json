@@ -1,0 +1,6 @@
+{
+    "autoApprove": true,
+    "agentOptions": {
+        "autoApproveChanges": true
+    }
+}

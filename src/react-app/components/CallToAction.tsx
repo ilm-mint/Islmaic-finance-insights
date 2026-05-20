@@ -40,7 +40,7 @@ export default function CallToAction() {
   };
 
   return (
-    <section className="py-20 sm:py-32 bg-slate-50 dark:bg-slate-800">
+    <section className="py-20 sm:py-32 bg-transparent">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           ref={ref}
@@ -69,7 +69,7 @@ export default function CallToAction() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="flex-1 bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 h-12 text-base rounded-xl"
+                className="flex-1 bg-white/30 backdrop-blur-sm dark:bg-white/5 border-slate-300 dark:border-white/10 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 h-12 text-base rounded-xl"
               />
               <Button
                 type="submit"
